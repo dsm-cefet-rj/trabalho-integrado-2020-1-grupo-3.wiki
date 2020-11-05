@@ -19,10 +19,6 @@
 
 </div>
 
-<h2 align="center">Risco geral do projeto</h2>
-
-Falta de adesão dos hóteis no negócio
-
 <h2 align="center">Recursos disponíveis</h2>
 
 1. Grupo de desenvolvedores, gerência e testes (membros)
