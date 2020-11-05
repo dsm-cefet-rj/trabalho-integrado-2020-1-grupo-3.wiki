@@ -25,9 +25,11 @@ Falta de adesão dos hóteis no negócio
 
 <h2 align="center">Recursos disponíveis</h2>
 
-1. Grupo de desenvolvedores e gerência
-1. Computadores
-1. GitHub
+1. Grupo de desenvolvedores, gerência e testes (membros)
+1. Computadores com os softwares necessários instalados
+1. Internet
+1. Plataforma de hospedagem
+1. GitHub para controle de versionamento
 1. HTML, CSS, JavaScript, React, Node, Express e MongoDB
 
 
