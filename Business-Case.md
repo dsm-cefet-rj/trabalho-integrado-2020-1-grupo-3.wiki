@@ -31,6 +31,9 @@ Após longa pesquisa, foi levantado algumas possíveis soluções, sendo elas:
 
 1. Alguns clientes podem ter dificuldades na utilização do aplicativo por não ser tão adepto as novas tecnologias e dessa forma, não se adaptarem a nova forma de realizar um pedido.
 1. Falta de adesão dos hóteis no negócio
+1. Pouco tempo entre as entregas, podendo gerar atrasos nas entregas
+1. Possíveis saídas de membros da equipe desenvolvedora e da equipe de gerência.
+1. Falta de experiência das equipes
 
 <h2 align="center">Cronograma de Marcos</h2>
 
