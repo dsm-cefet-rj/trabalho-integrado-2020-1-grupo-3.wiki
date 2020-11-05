@@ -1,4 +1,4 @@
-<h2 align="center">HISTÓRIAS DO USUÁRIOS E CRITÉRIOS DE ACEITAÇÃO</h2>
+<h2 align="center">Histórias dos usuários e Critérios de aceitação</h2>
 
 - Como _USUÁRIO_, eu quero inserir meu CPF e senha informada pela hotelaria para realizar o meu primeiro login na aplicação.
     1. Ser redirecionado para tela de home.
@@ -76,7 +76,7 @@
 
 <br/>
 
-<h2 align="center">CRITÉRIOS DE TÉRMINO DE PROJETO</h2>
+<h2 align="center">Critérios de término do projeto</h2>
 
 - É encerrado se o projeto final condiz com o informado pelos casos de uso, histórias do usuário, termos de aceitação e protótipo.
 - Falta de membros na equipe de gerência do projeto ou programação de softwares para web.
