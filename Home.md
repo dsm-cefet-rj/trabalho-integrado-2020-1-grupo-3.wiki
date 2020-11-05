@@ -74,7 +74,9 @@
 - Como _ADMINISTRADOR_, eu quero poder ver os dados do solicitando do pedido para que eu possa realizar a entrega em seu quarto e/ou ligar para o quarto a fim de tirar alguma dúvida.
     1. Gostaria de ver os dados do cliente que solicitou o pedido, como o número do quarto e o nome.
 
-<h2 align="center>CRITÉRIOS DE TÉRMINO DE PROJETO</h2>
+<br/>
+
+<h2 align="center">CRITÉRIOS DE TÉRMINO DE PROJETO</h2>
 
 - É encerrado se o projeto final condiz com o informado pelos casos de uso, histórias do usuário, termos de aceitação e protótipo.
 - Falta de membros na equipe de gerência do projeto ou programação de softwares para web.
