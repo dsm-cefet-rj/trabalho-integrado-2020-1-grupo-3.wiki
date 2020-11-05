@@ -1,5 +1,3 @@
-<h2 align="center">Cronograma de Marcos</h2>
-
 <div align="center">
 
 |Tarefa|Início|Duração|
