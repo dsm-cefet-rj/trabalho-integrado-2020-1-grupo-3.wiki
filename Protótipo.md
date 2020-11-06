@@ -21,3 +21,7 @@
 ## 06 - Conta
 
 ![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/blob/main/prototipo/Conta.png?raw=true)
+
+# Matriz CRUD
+
+![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/blob/main/tabela_CRUD.jpeg?raw=true)
