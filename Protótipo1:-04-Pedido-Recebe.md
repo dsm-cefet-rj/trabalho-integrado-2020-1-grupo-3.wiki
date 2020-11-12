@@ -1,1 +1,1 @@
-![](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/blob/main/prototipo/Pedido-Recebe.png?raw=true)
+![](https://i.imgur.com/1av14Hv.png)
