@@ -128,3 +128,11 @@
 
 <br/>
 <br></br>
+
+
+# Agrupamento de UHs por escopo de prioridade
+| Escopo   | Uhs                                                           |
+|----------|---------------------------------------------------------------|
+| Pedido   | UH_07, UH_08, UH_09, UH_10, UH_11, UH_12, UH_13, UH_14, UH_15 |
+| Refeição | UH_01, UH_06, UH_07, UH_08, UH_09                             |
+| Evento   | UH_01,UH_02, UH_03, UH_05                                     |
