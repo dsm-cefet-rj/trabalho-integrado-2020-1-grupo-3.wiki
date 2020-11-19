@@ -18,7 +18,7 @@
   - [UH_14](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_14)
   - [UH_15](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_15)
 
--[Agrupamento de UHs por escopo de prioridade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#agrupamento-de-uhs-por-escopo-de-prioridade)
+- [Agrupamento de UHs por escopo de prioridade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#agrupamento-de-uhs-por-escopo-de-prioridade)
 
 
 
