@@ -1,8 +1,6 @@
 <h2 align="center">Histórias dos usuários e Critérios de aceitação</h2>
 
 # Sumário
-- [Agrupamento de UHs por escopo de prioridade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#agrupamento-de-uhs-por-escopo-de-prioridade)
-
 - [Historias de Usuário](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#historias-de-usu%C3%A1rio)
   - [UH_01](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_01)
   - [UH_02](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_02)
@@ -20,15 +18,12 @@
   - [UH_14](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_14)
   - [UH_15](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_15)
 
+- [Agrupamento de UHs por escopo de prioridade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#agrupamento-de-uhs-por-escopo-de-prioridade)
+ - [HUs que aparecem em mais de um escopo]()
 
 
-# Agrupamento de UHs por escopo de prioridade
 
-| Prioridade | Escopo   | Uhs                                                           |
-|------------|----------|---------------------------------------------------------------|
-| 1          | Pedido   | [UH_07](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_07), [UH_08](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_08), [UH_09](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_09), [UH_10](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_10), [UH_11](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_11), [UH_12](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_12), [UH_13](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_13), [UH_14](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_14), [UH_15](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_15) |
-| 2          | Refeição | [UH_01](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_01), [UH_06](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_06), [UH_07](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_07), [UH_08](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_08), [UH_09](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_09)                             |
-| 3          | Evento   | [UH_01](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_01),[UH_02](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_02), [UH_03](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_03), [UH_05](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_05)                                     |
+
 
 
 # Historias de Usuário
@@ -138,13 +133,11 @@
     1. Gostaria de ver os dados do cliente que solicitou o pedido, como o número do quarto e o nome.
 
 <br/>
-<br></br>
-
 
 # Agrupamento de UHs por escopo de prioridade
 
 | Prioridade | Escopo   | Uhs                                                           |
 |------------|----------|---------------------------------------------------------------|
-| 1          | Pedido   | UH_07, UH_08, UH_09, UH_10, UH_11, UH_12, UH_13, UH_14, UH_15 |
-| 2          | Refeição | UH_01, UH_06, UH_07, UH_08, UH_09                             |
-| 3          | Evento   | UH_01,UH_02, UH_03, UH_05                                     |
+| 1          | Pedido   | [UH_07](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_07), [UH_08](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_08), [UH_09](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_09), [UH_10](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_10), [UH_11](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_11), [UH_12](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_12), [UH_13](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_13), [UH_14](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_14), [UH_15](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_15) |
+| 2          | Refeição | [UH_01](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_01), [UH_06](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_06), [UH_07](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_07), [UH_08](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_08), [UH_09](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_09)                             |
+| 3          | Evento   | [UH_01](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_01),[UH_02](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_02), [UH_03](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_03), [UH_05](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_05)                                     |
