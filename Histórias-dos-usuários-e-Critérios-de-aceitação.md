@@ -70,35 +70,35 @@
 
 <br/>
 <br></br>
-<h3>UH_09</h3>
+<h3>UH_11</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder cancelar um pedido de refeição para que eu possa ter a opção de desistir da solicitação.
     1. Gostaria de ver um alerta informando que o pedido foi cancelado com sucesso ou um alerta em caso de falha informando que não foi possível realizar a operação.
 
 <br/>
 <br></br>
-<h3>UH_11</h3>
+<h3>UH_12</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder editar um pedido de refeição para que eu possa adicionar/retirar itens na refeição.
     1. Gostaria de ver os dados do meu pedido para que eu possa realizar as operações necessárias.
 
 <br/>
 <br></br>
-<h3>UH_12</h3>
+<h3>UH_13</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder ver meus pedidos de solicitação para que eu possa ter controle do que estou pedindo.
     1. Gostaria de ver a listagem dos itens que foi pedido, ou seja, os pratos e as bebidas, separados por pedido.
 
 <br/>
 <br></br>
-<h3>UH_13</h3>
+<h3>UH_14</h3>
 
 - Como _ADMINISTRADOR_, eu gostaria de poder ver os pedidos de refeição para que eu possa informar a cozinha.
     1. Gostaria de ver a listagem dos novos pedidos, com os pratos e as bebidas, além das informações referentes ao cliente.
 
 <br/>
 <br></br>
-<h3>UH_14</h3>
+<h3>UH_15</h3>
 
 - Como _ADMINISTRADOR_, eu gostaria de poder ver os dados do solicitando do pedido para que eu possa realizar a entrega em seu quarto e/ou ligar para o quarto a fim de tirar alguma dúvida.
     1. Gostaria de ver os dados do cliente que solicitou o pedido, como o número do quarto e o nome.
