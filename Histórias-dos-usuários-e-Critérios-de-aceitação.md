@@ -49,21 +49,21 @@
 
 <br/>
 <br></br>
-<h3>UH_06</h3>
+<h3>UH_08</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder adicionar mais de uma refeição, para que, quando for necessário, eu possa solicitar mais de uma refeição.
     1. Em caso da necessidade de ter mais de uma refeição no pedido, gostaria de ao clicar no botão de “+” na tela, seja mostrado uma nova área de selecionar o prato e a bebida.
 
 <br/>
 <br></br>
-<h3>UH_07</h3>
+<h3>UH_09</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder selecionar qual(is) bebidas eu quero na refeição, para poder, em breve, realizar o pedido.
     1. Gostaria de ver o nome da bebida, quantidade, sabor e o preço.
 
 <br/>
 <br></br>
-<h3>UH_08</h3>
+<h3>UH_10</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder realizar a solicitação da refeição para que eu possa receber em meu quarto a refeição solicitada.
     1. Gostaria de ver um alerta informando que o pedido foi solicitado a cozinha com sucesso ou um alerta em caso de falha informando que não foi possível.
@@ -77,28 +77,28 @@
 
 <br/>
 <br></br>
-<h3>UH_10</h3>
+<h3>UH_11</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder editar um pedido de refeição para que eu possa adicionar/retirar itens na refeição.
     1. Gostaria de ver os dados do meu pedido para que eu possa realizar as operações necessárias.
 
 <br/>
 <br></br>
-<h3>UH_11</h3>
+<h3>UH_12</h3>
 
 - Como _USUÁRIO_, eu gostaria de poder ver meus pedidos de solicitação para que eu possa ter controle do que estou pedindo.
     1. Gostaria de ver a listagem dos itens que foi pedido, ou seja, os pratos e as bebidas, separados por pedido.
 
 <br/>
 <br></br>
-<h3>UH_12</h3>
+<h3>UH_13</h3>
 
 - Como _ADMINISTRADOR_, eu gostaria de poder ver os pedidos de refeição para que eu possa informar a cozinha.
     1. Gostaria de ver a listagem dos novos pedidos, com os pratos e as bebidas, além das informações referentes ao cliente.
 
 <br/>
 <br></br>
-<h3>UH_13</h3>
+<h3>UH_14</h3>
 
 - Como _ADMINISTRADOR_, eu gostaria de poder ver os dados do solicitando do pedido para que eu possa realizar a entrega em seu quarto e/ou ligar para o quarto a fim de tirar alguma dúvida.
     1. Gostaria de ver os dados do cliente que solicitou o pedido, como o número do quarto e o nome.
