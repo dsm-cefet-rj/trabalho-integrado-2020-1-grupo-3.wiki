@@ -1,7 +1,6 @@
 <h2 align="center">Histórias dos usuários e Critérios de aceitação</h2>
 
 # Sumário
-- [Sumário](#sumário)
 - [Historias de Usuário](#Histórias_de_Usuário)
   - [UH_01](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_01)
   - [UH_02](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_02)
@@ -19,6 +18,7 @@
   - [UH_14](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_14)
   - [UH_15](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#uh_15)
 
+-[Agrupamento de UHs por escopo de prioridade](https://github.com/dsm-cefet-rj/trabalho-integrado-2020-1-grupo-3/wiki/Hist%C3%B3rias-dos-usu%C3%A1rios-e-Crit%C3%A9rios-de-aceita%C3%A7%C3%A3o#agrupamento-de-uhs-por-escopo-de-prioridade)
 
 
 
@@ -131,8 +131,9 @@
 
 
 # Agrupamento de UHs por escopo de prioridade
-| Escopo   | Uhs                                                           |
-|----------|---------------------------------------------------------------|
-| Pedido   | UH_07, UH_08, UH_09, UH_10, UH_11, UH_12, UH_13, UH_14, UH_15 |
-| Refeição | UH_01, UH_06, UH_07, UH_08, UH_09                             |
-| Evento   | UH_01,UH_02, UH_03, UH_05                                     |
+
+| Prioridade | Escopo   | Uhs                                                           |
+|------------|----------|---------------------------------------------------------------|
+| 1          | Pedido   | UH_07, UH_08, UH_09, UH_10, UH_11, UH_12, UH_13, UH_14, UH_15 |
+| 2          | Refeição | UH_01, UH_06, UH_07, UH_08, UH_09                             |
+| 3          | Evento   | UH_01,UH_02, UH_03, UH_05                                     |
